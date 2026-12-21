@@ -438,5 +438,15 @@ function go(){var w=document.querySelector('.langs');if(!w){setTimeout(go,300);r
   else if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent=TX[l][1];setTimeout(lab,2000)},function(){prompt('',u)})}else prompt('',u)})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <!-- /PARTAGE -->
+<!-- TRANSPORTS : bandeau bus et tram en haut de l'accueil (21/12/2026, règles vérifiées sur montpellier.fr le 21/12/2026) -->
+<style>#itaTam{max-width:560px;margin:0 auto 12px;padding:9px 14px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;font:500 13px/1.45 Inter,system-ui,sans-serif;text-align:center}#itaTam a{color:var(--gold,#e9c46a);font-weight:700}</style>
+<script>(function(){var TX={"fr": "🚋 Bus et tram gratuits pour les habitants des 31 communes de la Métropole, avec le pass gratuité TaM (sur smartphone ou carte TaM). Visiteurs : un ticket payant est obligatoire (appli M'Ticket TaM, distributeurs en station). Plus d'infos sur tam-voyages.com", "en": "🚋 Free buses and trams for residents of the 31 towns of the Montpellier metropolitan area, with the TaM free pass (on smartphone or TaM card). Visitors need a paid ticket (M'Ticket TaM app, ticket machines at stops). More at tam-voyages.com", "nl": "🚋 Gratis bus en tram voor inwoners van de 31 gemeenten van de metropool Montpellier, met de gratis TaM-pas (op smartphone of TaM-kaart). Bezoekers hebben een betaald ticket nodig (app M'Ticket TaM, automaten bij de haltes). Meer info op tam-voyages.com", "de": "🚋 Kostenlose Busse und Straßenbahnen für Einwohner der 31 Gemeinden der Metropole Montpellier, mit dem kostenlosen TaM-Pass (auf dem Smartphone oder der TaM-Karte). Besucher brauchen ein bezahltes Ticket (App M'Ticket TaM, Automaten an den Haltestellen). Mehr auf tam-voyages.com", "es": "🚋 Autobús y tranvía gratis para los habitantes de los 31 municipios de la metrópoli de Montpellier, con el pase gratuito TaM (en el móvil o la tarjeta TaM). Los visitantes necesitan un billete de pago (app M'Ticket TaM, máquinas en las paradas). Más información en tam-voyages.com"};
+function lg(){var l='fr';try{l=(typeof L!=='undefined'&&L)||document.documentElement.lang||'fr'}catch(e){}l=String(l).slice(0,2);return TX[l]?l:'fr'}
+function go(){var w=document.getElementById('itaShr')||document.querySelector('.langs');if(!w){setTimeout(go,300);return}if(document.getElementById('itaTam'))return;
+ var p=document.createElement('p');p.id='itaTam';p.setAttribute('translate','no');p.setAttribute('role','note');
+ var lab=function(){p.innerHTML=TX[lg()].replace('tam-voyages.com','<a href="https://www.tam-voyages.com" target="_blank" rel="noopener">tam-voyages.com</a>')};lab();
+ w.parentNode.insertBefore(p,w.nextSibling);var g=document.querySelector('.langs');if(g)g.addEventListener('click',function(){setTimeout(lab,50)})}
+if(document.readyState!=='loading')setTimeout(go,0);else document.addEventListener('DOMContentLoaded',function(){setTimeout(go,0)})})();</script>
+<!-- /TRANSPORTS -->
 </body>
 </html>
