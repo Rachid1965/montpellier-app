@@ -6,3 +6,7 @@ Données : https://app.metropoleintheair.com/data/live/montpellier.json (DATAtou
 Blason et silhouette (aqueduc, Peyrou, cathédrale) : dessins originaux, blason d'après le blasonnement de la ville.
 
 © Christophe Bey – MetropoleInTheAir. Tous droits réservés.
+
+## Droits
+
+© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
