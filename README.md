@@ -5,8 +5,8 @@ Adresse prévue : https://montpellier.metropoleintheair.com — même modèle qu
 Données : https://app.metropoleintheair.com/data/live/montpellier.json (DATAtourisme + OpenAgenda, 3 fois par jour) + data/ajouts/montpellier.json (ajouts vérifiés à la main).
 Blason et silhouette (aqueduc, Peyrou, cathédrale) : dessins originaux, blason d'après le blasonnement de la ville.
 
-© Christophe Bey – MetropoleInTheAir. Tous droits réservés.
+© MetropoleInTheAir. Tous droits réservés.
 
 ## Droits
 
-© 2026 Christophe Bey – MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
+© 2026 MetropoleInTheAir. Tous droits réservés, sauf données ouvertes et éléments de tiers : voir [LICENSE.md](LICENSE.md).
